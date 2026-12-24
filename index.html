@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uzma Ejaz — Portfolio FAQ Bot</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+    body {
+      background: #f0f4f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 16px;
+    }
+    .chat-container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 480px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 600px;
+    }
+    .chat-header {
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 16px 20px;
+    }
+    .chat-header h2 { margin: 0; font-size: 18px; }
+    .chat-header p { margin: 4px 0 0; font-size: 12px; opacity: 0.85; }
+    .chat-box {
+      flex: 1;
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: #f8fafc;
+    }
+    .message {
+      max-width: 82%;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      line-height: 1.45;
+      word-wrap: break-word;
+    }
+    .bot-msg {
+      background: #e2e8f0;
+      color: #0f172a;
+      align-self: flex-start;
+      border-bottom-left-radius: 4px;
+    }
+    .user-msg {
+      background: #2563eb;
+      color: #ffffff;
+      align-self: flex-end;
+      border-bottom-right-radius: 4px;
+    }
+    .quick-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 14px;
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+    }
+    .quick-btns button {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 16px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .quick-btns button:hover { background: #dbeafe; }
+    .chat-input {
+      display: flex;
+      padding: 12px;
+      background: #ffffff;
+      border-top: 1px solid #e2e8f0;
+      gap: 8px;
+    }
+    .chat-input input {
+      flex: 1;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+    }
+    .chat-input button {
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 0 16px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .chat-input button:hover { background: #1e40af; }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <h2>Uzma Ejaz — Portfolio Assistant</h2>
+      <p>Ask me about skills, projects, education, or contact info!</p>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+      <div class="message bot-msg">
+        Hi! I'm Uzma's Portfolio FAQ Bot. Ask me anything about her <b>about, education, skills, projects, experience, certifications,</b> or <b>contact details</b>.
+      </div>
+    </div>
+
+    <div class="quick-btns">
+      <button onclick="sendQuick('About Uzma')">About</button>
+      <button onclick="sendQuick('What is your education?')">Education</button>
+      <button onclick="sendQuick('What are your skills?')">Skills</button>
+      <button onclick="sendQuick('Show me your projects')">Projects</button>
+      <button onclick="sendQuick('Tell me about your experience')">Experience</button>
+      <button onclick="sendQuick('What are your certifications?')">Certifications</button>
+      <button onclick="sendQuick('How can I contact you?')">Contact</button>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Type your question..." onkeypress="if(event.key==='Enter') sendMessage()" />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script>
+    let portfolioData = {};
+
+    // Load data from portfolio_data.json
+    fetch("portfolio_data.json")
+      .then(res => res.json())
+      .then(data => { portfolioData = data; })
+      .catch(err => console.error("Error loading portfolio_data.json:", err));
+
+    function addMessage(text, sender) {
+      const chatBox = document.getElementById("chatBox");
+      const msgDiv = document.createElement("div");
+      msgDiv.className = "message " + (sender === "user" ? "user-msg" : "bot-msg");
+      msgDiv.innerHTML = text;
+      chatBox.appendChild(msgDiv);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function getBotReply(question) {
+      const q = question.toLowerCase();
+
+      if (q.match(/^(hi|hello|hey|salam|assalam)/)) {
+        return `Hello! I'm ${portfolioData.name || "Uzma"}'s assistant. Feel free to ask about her <b>about, education, skills, projects, experience, certifications,</b> or <b>contact info</b>.`;
+      }
+      if (q.includes("experience") || q.includes("work") || q.includes("job") || q.includes("upwork") || q.includes("teach")) {
+        return `<b>Experience:</b><br>${portfolioData.experience}`;
+      }
+      if (q.includes("education") || q.includes("degree") || q.includes("cgpa") || q.includes("university") || q.includes("study")) {
+        return `<b>Education:</b><br>${portfolioData.education}`;
+      }
+      if (q.includes("skill") || q.includes("tool") || q.includes("python") || q.includes("sql") || q.includes("power bi") || q.includes("tableau")) {
+        return `<b>Technical Skills:</b><br>${portfolioData.skills}`;
+      }
+      if (q.includes("project") || q.includes("portfolio") || q.includes("dashboard")) {
+        return `<b>Projects:</b><br>${portfolioData.projects}`;
+      }
+      if (q.includes("certif") || q.includes("course") || q.includes("linkedin")) {
+        return `<b>Certifications & Courses:</b><br>${portfolioData.certifications}`;
+      }
+      if (q.includes("contact") || q.includes("email") || q.includes("github") || q.includes("hire") || q.includes("reach")) {
+        return `<b>Contact Information:</b><br>${portfolioData.contact}`;
+      }
+      if (q.includes("about") || q.includes("name") || q.includes("who are you") || q.includes("location") || q.includes("visa") || q.includes("remote") || q.includes("resident")) {
+        return `<b>${portfolioData.name}</b> — ${portfolioData.title}.<br>${portfolioData.location}.`;
+      }
+      return "I can answer questions about Uzma's <b>about, education, skills, projects, experience, certifications,</b> or <b>contact info</b>. Try clicking one of the quick buttons above!";
+    }
+
+    function sendMessage() {
+      const input = document.getElementById("userInput");
+      const text = input.value.trim();
+      if (!text) return;
+      addMessage(text, "user");
+      input.value = "";
+      setTimeout(() => {
+        addMessage(getBotReply(text), "bot");
+      }, 250);
+    }
+
+    function sendQuick(text) {
+      document.getElementById("userInput").value = text;
+      sendMessage();
+    }
+  </script>
+</body>
+</html>
