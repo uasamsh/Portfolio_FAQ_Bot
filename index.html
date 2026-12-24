@@ -8,34 +8,75 @@
     * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
     body {
       background: #f0f4f8;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
       margin: 0;
-      padding: 16px;
+      min-height: 100vh;
     }
+
+    /* Floating Live Chat Toggle Button */
+    #chatToggle {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      border-radius: 50px;
+      padding: 14px 22px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(30, 58, 138, 0.35);
+      z-index: 1000;
+      transition: transform 0.2s, background 0.2s;
+    }
+    #chatToggle:hover {
+      background: #1e40af;
+      transform: scale(1.04);
+    }
+
+    /* Floating Chat Window */
     .chat-container {
+      display: none; /* Shuru mein band rahega */
+      position: fixed;
+      bottom: 86px;
+      right: 24px;
       background: #ffffff;
-      width: 100%;
-      max-width: 480px;
+      width: 380px;
+      max-width: calc(100vw - 32px);
       border-radius: 16px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
       overflow: hidden;
-      display: flex;
       flex-direction: column;
-      height: 600px;
+      height: 540px;
+      max-height: calc(100vh - 110px);
+      z-index: 999;
     }
+    .chat-container.open {
+      display: flex;
+    }
+
     .chat-header {
       background: #1e3a8a;
       color: #ffffff;
-      padding: 16px 20px;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
-    .chat-header h2 { margin: 0; font-size: 18px; }
-    .chat-header p { margin: 4px 0 0; font-size: 12px; opacity: 0.85; }
+    .chat-header h2 { margin: 0; font-size: 16px; }
+    .chat-header p { margin: 2px 0 0; font-size: 11px; opacity: 0.85; }
+    .close-btn {
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      font-size: 20px;
+      cursor: pointer;
+      line-height: 1;
+    }
+
     .chat-box {
       flex: 1;
-      padding: 16px;
+      padding: 14px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
@@ -43,10 +84,10 @@
       background: #f8fafc;
     }
     .message {
-      max-width: 82%;
-      padding: 10px 14px;
+      max-width: 85%;
+      padding: 10px 13px;
       border-radius: 12px;
-      font-size: 14px;
+      font-size: 13.5px;
       line-height: 1.45;
       word-wrap: break-word;
     }
@@ -66,7 +107,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      padding: 8px 14px;
+      padding: 8px 12px;
       background: #ffffff;
       border-top: 1px solid #e2e8f0;
     }
@@ -75,24 +116,24 @@
       color: #1d4ed8;
       border: 1px solid #bfdbfe;
       border-radius: 16px;
-      padding: 5px 10px;
+      padding: 4px 10px;
       font-size: 12px;
       cursor: pointer;
     }
     .quick-btns button:hover { background: #dbeafe; }
     .chat-input {
       display: flex;
-      padding: 12px;
+      padding: 10px 12px;
       background: #ffffff;
       border-top: 1px solid #e2e8f0;
       gap: 8px;
     }
     .chat-input input {
       flex: 1;
-      padding: 10px 12px;
+      padding: 9px 12px;
       border: 1px solid #cbd5e1;
       border-radius: 8px;
-      font-size: 14px;
+      font-size: 13.5px;
       outline: none;
     }
     .chat-input button {
@@ -100,18 +141,26 @@
       color: #ffffff;
       border: none;
       border-radius: 8px;
-      padding: 0 16px;
-      font-size: 14px;
+      padding: 0 14px;
+      font-size: 13.5px;
       cursor: pointer;
     }
     .chat-input button:hover { background: #1e40af; }
   </style>
 </head>
 <body>
-  <div class="chat-container">
+
+  <!-- Floating Toggle Button -->
+  <button id="chatToggle" onclick="toggleChat()">💬 Live Chat</button>
+
+  <!-- Chat Widget -->
+  <div class="chat-container" id="chatWidget">
     <div class="chat-header">
-      <h2>Uzma Ejaz — Portfolio Assistant</h2>
-      <p>Ask me about skills, projects, education, or contact info!</p>
+      <div>
+        <h2>Uzma Ejaz — Portfolio Assistant</h2>
+        <p>Ask about skills, projects, education, or contact info!</p>
+      </div>
+      <button class="close-btn" onclick="toggleChat()" aria-label="Close chat">&times;</button>
     </div>
 
     <div class="chat-box" id="chatBox">
@@ -144,6 +193,17 @@
       .then(res => res.json())
       .then(data => { portfolioData = data; })
       .catch(err => console.error("Error loading portfolio_data.json:", err));
+
+    function toggleChat() {
+      const widget = document.getElementById("chatWidget");
+      const btn = document.getElementById("chatToggle");
+      widget.classList.toggle("open");
+      if (widget.classList.contains("open")) {
+        btn.innerHTML = "✖ Close Chat";
+      } else {
+        btn.innerHTML = "💬 Live Chat";
+      }
+    }
 
     function addMessage(text, sender) {
       const chatBox = document.getElementById("chatBox");
