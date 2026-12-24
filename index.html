@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Uzma Ejaz — Data Analyst Portfolio</title>
+  <title>Uzma Ejaz | Entry-Level Data Analyst &amp; Junior Data Scientist</title>
+  <meta name="description" content="Uzma Ejaz: entry-level data analyst and junior data scientist. Python, SQL, Power BI, Tableau, Excel and machine learning projects. US Permanent Resident, open to remote, hybrid or on-site roles." />
   <style>
     * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
     body {
@@ -175,6 +176,10 @@
       align-self: flex-end;
       border-bottom-right-radius: 4px;
     }
+
+    .bot-msg a { color: #1d4ed8; }
+    .bot-msg code { background: #f1f5f9; padding: 1px 4px; border-radius: 4px; font-size: 12px; font-family: Consolas, monospace; white-space: pre-wrap; word-break: break-word; }
+    .q-link { display: block; margin: 4px 0; color: #1d4ed8; text-decoration: underline; cursor: pointer; }
     .quick-btns {
       display: flex;
       flex-wrap: wrap;
@@ -226,10 +231,11 @@
   <div class="portfolio-wrapper">
     <div class="hero">
       <h1>Uzma Ejaz</h1>
-      <p class="subtitle">Entry-Level Data Analyst | Aspiring Junior Data Scientist &amp; Machine Learning Enthusiast<br>US Permanent Resident • Seeking Entry-Level Roles</p>
+      <p class="subtitle">Entry-Level Data Analyst | Junior Data Scientist<br>Python • SQL • Power BI • Tableau • Machine Learning<br>US Permanent Resident • Open to Remote, Hybrid or On-site roles</p>
       <div class="hero-links">
         <a href="https://github.com/uasamsh" target="_blank">GitHub Profile</a>
         <a href="https://www.linkedin.com/in/uzma-ejaz/" target="_blank" class="secondary">LinkedIn</a>
+        <a href="Uzma_Ejaz_Resume.pdf" target="_blank" class="secondary">Resume</a>
         <a href="mailto:uzmaejaz1408@gmail.com" class="secondary">Email Me</a>
       </div>
     </div>
@@ -262,7 +268,7 @@
       <span class="skill-pill">Git &amp; GitHub</span>
     </div>
 
-    <p class="chat-hint">💡 Want to know more about my <b>education, experience,</b> or <b>certifications</b>? Click the <b>💬 Live Chat</b> button in the bottom-right corner!</p>
+    <p class="chat-hint">💡 Want to know more about my <b>education, experience, certifications</b> or <b>technical skills</b>? You can even ask interview-style questions about SQL, Python, statistics and machine learning. Click the <b>💬 Live Chat</b> button in the bottom-right corner!</p>
   </div>
 
   <!-- Floating Toggle Button -->
@@ -280,17 +286,20 @@
 
     <div class="chat-box" id="chatBox">
       <div class="message bot-msg">
-        Hi! I'm Uzma's Portfolio FAQ Bot. Ask me anything about her <b>about, education, skills, projects, experience, certifications,</b> or <b>contact details</b>.
+        Hi! I'm Uzma's Portfolio FAQ Bot. Ask me about her <b>background, target roles, work authorization, skills, projects, resume</b> or <b>contact details</b>. You can also ask <b>technical interview questions</b> (SQL, Python, statistics, ML, Power BI). Type <b>help</b> to see topics.
       </div>
     </div>
 
     <div class="quick-btns">
       <button onclick="sendQuick('About Uzma')">About</button>
+      <button onclick="sendQuick('What roles are you looking for?')">Target Roles</button>
       <button onclick="sendQuick('What is your education?')">Education</button>
       <button onclick="sendQuick('What are your skills?')">Skills</button>
       <button onclick="sendQuick('Show me your projects')">Projects</button>
       <button onclick="sendQuick('Tell me about your experience')">Experience</button>
       <button onclick="sendQuick('What are your certifications?')">Certifications</button>
+      <button onclick="sendQuick('Show me your resume')">Resume</button>
+      <button onclick="sendQuick('Technical questions')">Technical Q&amp;A</button>
       <button onclick="sendQuick('How can I contact you?')">Contact</button>
     </div>
 
@@ -302,10 +311,11 @@
 
   <script>
     let portfolioData = {};
+    let faqs = [];
 
     fetch("portfolio_data.json")
       .then(res => res.json())
-      .then(data => { portfolioData = data; })
+      .then(data => { portfolioData = data; faqs = data.faq || []; })
       .catch(err => console.error("Error loading portfolio_data.json:", err));
 
     function toggleChat() {
@@ -323,39 +333,78 @@
       const chatBox = document.getElementById("chatBox");
       const msgDiv = document.createElement("div");
       msgDiv.className = "message " + (sender === "user" ? "user-msg" : "bot-msg");
-      msgDiv.innerHTML = text;
+      if (sender === "user") { msgDiv.textContent = text; } else { msgDiv.innerHTML = text; }
       chatBox.appendChild(msgDiv);
       chatBox.scrollTop = chatBox.scrollHeight;
     }
 
-    function getBotReply(question) {
-      const q = question.toLowerCase();
+    // Lowercase, remove punctuation, and pad with spaces so whole words can be matched
+    function normalize(s) {
+      return " " + s.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, " ").trim() + " ";
+    }
 
-      if (q.match(/^(hi|hello|hey|salam|assalam)/)) {
-        return `Hello! I'm ${portfolioData.name || "Uzma"}'s assistant. Feel free to ask about her <b>about, education, skills, projects, experience, certifications,</b> or <b>contact info</b>.`;
+    // Find the FAQ entry whose keywords best match the question
+    function findFaq(question) {
+      const qn = normalize(question);
+      let best = null, bestScore = 0;
+      for (const faq of faqs) {
+        let score = 0;
+        for (const kw of faq.keywords) {
+          if (kw.startsWith("=")) {
+            if (qn === normalize(kw.slice(1))) score += 100;
+            continue;
+          }
+          const n = normalize(kw).trim();
+          const needle = " " + n + (n.length <= 3 ? " " : "");
+          if (qn.includes(needle)) score += n.split(" ").length * 10 + n.length;
+        }
+        if (score > 0) score += faq.priority || 0;
+        if (score > bestScore) { best = faq; bestScore = score; }
       }
-      if (q.includes("experience") || q.includes("work") || q.includes("job") || q.includes("upwork") || q.includes("teach")) {
-        return `<b>Experience:</b><br>${portfolioData.experience}`;
+      return best;
+    }
+
+    function escapeAttr(s) {
+      return s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    }
+
+    function linkList(questions) {
+      return questions.map(q => `<a href="#" class="q-link" data-q="${escapeAttr(q)}">${q}</a>`).join("");
+    }
+
+    function buildReply(faq) {
+      let html = faq.answer;
+      if (faq.links) {
+        html += "<br>" + linkList(faq.links);
+      } else if (faq.menu) {
+        const cats = Array.isArray(faq.menu) ? faq.menu : [faq.menu];
+        const items = faqs.filter(f => cats.includes(f.category) && f.question).map(f => f.question);
+        html += "<br>" + linkList(items);
       }
-      if (q.includes("education") || q.includes("degree") || q.includes("cgpa") || q.includes("university") || q.includes("study")) {
-        return `<b>Education:</b><br>${portfolioData.education}`;
+      return html;
+    }
+
+    function getBotReply(question) {
+      const q = question.trim().toLowerCase();
+
+      if (!faqs.length) {
+        return "Sorry, my data could not be loaded. If you opened this file from your computer, please use the live link or run a local web server. Otherwise refresh the page.";
       }
-      if (q.includes("skill") || q.includes("tool") || q.includes("python") || q.includes("sql") || q.includes("power bi") || q.includes("tableau")) {
-        return `<b>Technical Skills:</b><br>${portfolioData.skills}`;
+      if (/^(hi|hello|hey|salam|assalam|assalamualaikum)\b[\s!.,]*(there|uzma)?[\s!.,]*$/.test(q)) {
+        return `Hello! I'm ${portfolioData.name || "Uzma"}'s assistant. Ask about her <b>background, target roles, skills, projects, resume</b> or <b>contact info</b>, or type <b>help</b> to see topics.`;
       }
-      if (q.includes("project") || q.includes("portfolio") || q.includes("dashboard")) {
-        return `<b>Projects:</b><br>${portfolioData.projects}`;
+      if (/^(thanks|thank you|thx|shukriya)\b/.test(q)) {
+        return "You're welcome! Anything else you would like to know about Uzma?";
       }
-      if (q.includes("certif") || q.includes("course") || q.includes("linkedin")) {
-        return `<b>Certifications & Courses:</b><br>${portfolioData.certifications}`;
+      if (/^(bye|goodbye|see you)\b/.test(q)) {
+        return "Thank you for visiting Uzma's portfolio! To get in touch, email her at " + portfolioData.contact.email + ".";
       }
-      if (q.includes("contact") || q.includes("email") || q.includes("github") || q.includes("hire") || q.includes("reach")) {
-        return `<b>Contact Information:</b><br>${portfolioData.contact}`;
-      }
-      if (q.includes("about") || q.includes("name") || q.includes("who are you") || q.includes("location") || q.includes("visa") || q.includes("remote") || q.includes("resident")) {
-        return `<b>${portfolioData.name}</b> — ${portfolioData.title}.<br>${portfolioData.location}.`;
-      }
-      return "I can answer questions about Uzma's <b>about, education, skills, projects, experience, certifications,</b> or <b>contact info</b>. Try clicking one of the quick buttons above!";
+
+      const faq = findFaq(question);
+      if (faq) return buildReply(faq);
+
+      return "I'm not sure about that one. Try the topics below, or email Uzma at <a href='mailto:" + portfolioData.contact.email + "'>" + portfolioData.contact.email + "</a>." +
+        "<br>" + linkList(["About Uzma", "What roles are you looking for?", "What are your skills?", "Show me your projects", "Technical questions", "How can I contact you?"]);
     }
 
     function sendMessage() {
@@ -373,6 +422,12 @@
       document.getElementById("userInput").value = text;
       sendMessage();
     }
+
+    // Clicking a suggested question in a bot message asks that question
+    document.getElementById("chatBox").addEventListener("click", function (e) {
+      const link = e.target.closest(".q-link");
+      if (link) { e.preventDefault(); sendQuick(link.dataset.q); }
+    });
   </script>
 </body>
 </html>
