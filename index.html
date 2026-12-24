@@ -3,13 +3,87 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Uzma Ejaz — Portfolio FAQ Bot</title>
+  <title>Uzma Ejaz — Data Analyst Portfolio</title>
   <style>
     * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
     body {
       background: #f0f4f8;
+      color: #0f172a;
       margin: 0;
       min-height: 100vh;
+    }
+
+    /* Main Portfolio Page */
+    .portfolio-wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 60px 24px 100px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #ffffff;
+      padding: 48px 36px;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(30, 58, 138, 0.2);
+      margin-bottom: 32px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: 34px; }
+    .hero p.subtitle { margin: 0 0 18px; font-size: 17px; opacity: 0.92; line-height: 1.5; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-links a {
+      background: #ffffff;
+      color: #1e3a8a;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: opacity 0.2s;
+    }
+    .hero-links a.secondary {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+    .hero-links a:hover { opacity: 0.9; }
+
+    .section-title {
+      font-size: 20px;
+      margin: 32px 0 14px;
+      color: #1e3a8a;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #ffffff;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 16px; color: #0f172a; }
+    .card p { margin: 0; font-size: 14px; color: #475569; line-height: 1.5; }
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .skill-pill {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .chat-hint {
+      margin-top: 28px;
+      font-size: 14px;
+      color: #475569;
     }
 
     /* Floating Live Chat Toggle Button */
@@ -36,7 +110,7 @@
 
     /* Floating Chat Window */
     .chat-container {
-      display: none; /* Shuru mein band rahega */
+      display: none;
       position: fixed;
       bottom: 86px;
       right: 24px;
@@ -51,9 +125,7 @@
       max-height: calc(100vh - 110px);
       z-index: 999;
     }
-    .chat-container.open {
-      display: flex;
-    }
+    .chat-container.open { display: flex; }
 
     .chat-header {
       background: #1e3a8a;
@@ -150,6 +222,49 @@
 </head>
 <body>
 
+  <!-- Main Portfolio Content -->
+  <div class="portfolio-wrapper">
+    <div class="hero">
+      <h1>Uzma Ejaz</h1>
+      <p class="subtitle">Entry-Level Data Analyst | Aspiring Junior Data Scientist &amp; Machine Learning Enthusiast<br>US Permanent Resident • Seeking Entry-Level Roles</p>
+      <div class="hero-links">
+        <a href="https://github.com/uasamsh" target="_blank">GitHub Profile</a>
+        <a href="https://www.linkedin.com/in/uzma-ejaz/" target="_blank" class="secondary">LinkedIn</a>
+        <a href="mailto:uzmaejaz1408@gmail.com" class="secondary">Email Me</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h3>Portfolio FAQ Chatbot</h3>
+        <p>Interactive recruiter assistant built with HTML, CSS, JavaScript, and JSON, deployed on GitHub Pages.</p>
+      </div>
+      <div class="card">
+        <h3>Titanic Survival Analysis</h3>
+        <p>Interactive Tableau dashboard analyzing survival patterns by sex, class, age group, and family size.</p>
+      </div>
+      <div class="card">
+        <h3>World Population Analysis</h3>
+        <p>Global population Tableau dashboard covering demographic trends from 1970–2022.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Core Skills</h2>
+    <div class="skills-list">
+      <span class="skill-pill">Python</span>
+      <span class="skill-pill">SQL</span>
+      <span class="skill-pill">Power BI</span>
+      <span class="skill-pill">Tableau</span>
+      <span class="skill-pill">MS Excel</span>
+      <span class="skill-pill">Machine Learning</span>
+      <span class="skill-pill">HTML / CSS / JS</span>
+      <span class="skill-pill">Git &amp; GitHub</span>
+    </div>
+
+    <p class="chat-hint">💡 Want to know more about my <b>education, experience,</b> or <b>certifications</b>? Click the <b>💬 Live Chat</b> button in the bottom-right corner!</p>
+  </div>
+
   <!-- Floating Toggle Button -->
   <button id="chatToggle" onclick="toggleChat()">💬 Live Chat</button>
 
@@ -188,7 +303,6 @@
   <script>
     let portfolioData = {};
 
-    // Load data from portfolio_data.json
     fetch("portfolio_data.json")
       .then(res => res.json())
       .then(data => { portfolioData = data; })
