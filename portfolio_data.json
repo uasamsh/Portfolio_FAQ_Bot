@@ -50,7 +50,12 @@
         "onsite",
         "on site",
         "remote",
-        "opportunities"
+        "opportunities",
+        "in the office",
+        "in person",
+        "days a week",
+        "days per week",
+        "office"
       ],
       "answer": "<b>Target roles:</b> Entry-Level Data Analyst, Junior Data Scientist.<br><b>Work arrangement:</b> Remote, Hybrid, or On-site (within commuting distance in CT).<br>Uzma is a US Permanent Resident based in Connecticut, USA.",
       "priority": 10
@@ -94,7 +99,13 @@
         "city",
         "commute",
         "time zone",
-        "timezone"
+        "timezone",
+        "do you live",
+        "live in",
+        "live near",
+        "connecticut",
+        "ct",
+        "nearby"
       ],
       "answer": "Uzma is based in Connecticut, USA. She is not willing to relocate, and is open to <b>Remote</b> roles or <b>Hybrid / On-site</b> roles within commuting distance."
     },
@@ -111,7 +122,11 @@
         "move to another city",
         "move to another state",
         "moving",
-        "relocating"
+        "relocating",
+        "willing to move",
+        "move to",
+        "moving to",
+        "relocating to"
       ],
       "answer": "<b>No, Uzma is not willing to relocate.</b> She is based in Connecticut, USA, and is open to <b>Remote</b> roles or <b>Hybrid / On-site</b> roles within commuting distance.",
       "priority": 15
@@ -134,9 +149,16 @@
         "employment type",
         "type of employment",
         "temp",
-        "internship"
+        "internship",
+        "can you start",
+        "start next week",
+        "next week",
+        "start soon",
+        "how soon can",
+        "start working",
+        "when are you available"
       ],
-      "answer": "Uzma is actively seeking entry-level roles. For start date and employment type (full-time), please email her at uzmaejaz1408@gmail.com.",
+      "answer": "Uzma is currently employed and actively seeking full-time entry-level roles. For her start date and availability, please email her at uzmaejaz1408@gmail.com.",
       "priority": 10
     },
     {
@@ -192,7 +214,7 @@
         "hire her",
         "hiring"
       ],
-      "answer": "<b>Contact Information:</b><br><b>Email:</b> <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a><br><b>LinkedIn:</b> <a href='https://www.linkedin.com/in/uzma-ejaz/' target='_blank'>https://www.linkedin.com/in/uzma-ejaz/</a>",
+      "answer": "<b>Contact Information:</b><br><b>Email:</b> <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a><br><b>GitHub:</b> <a href='https://github.com/uasamsh' target='_blank'>https://github.com/uasamsh</a><br><b>LinkedIn:</b> <a href='https://www.linkedin.com/in/uzma-ejaz/' target='_blank'>https://www.linkedin.com/in/uzma-ejaz/</a>",
       "priority": 10
     },
     {
@@ -292,7 +314,21 @@
         "employed",
         "employment status",
         "current role",
-        "current employer"
+        "current employer",
+        "currently work",
+        "working now",
+        "work now",
+        "where do you work",
+        "where are you working",
+        "right now",
+        "martin kellogg",
+        "kellogg",
+        "newington",
+        "school job",
+        "administrative support",
+        "administrative",
+        "admin support",
+        "present employer"
       ],
       "answer": "<b>Yes, currently employed:</b> Uzma is working in an <b>Administrative Support</b> role at <b>Martin Kellogg Middle School</b> (Newington Public Schools, Newington, CT) since <b>December 16, 2026</b>.<br>She is actively seeking entry-level <b>Data Analyst</b> or <b>Junior Data Scientist</b> roles (Remote, Hybrid, or On-site).",
       "priority": 15
@@ -344,12 +380,12 @@
         "switch careers",
         "transition",
         "changing careers",
-        "pivot",
         "why data",
         "why data analytics",
         "why did you leave",
         "why data science",
-        "background in education"
+        "background in education",
+        "career pivot"
       ],
       "answer": "After 11 years as a classroom teacher, Uzma completed her Master of Computer Science (2023) and trained in data analytics, building on a BA in Economics with mathematics and statistics. Teaching gave her skills she uses in data work: explaining complex ideas simply, patience, planning and presenting clearly to different audiences.",
       "priority": 12
@@ -470,15 +506,21 @@
       "category": "profile",
       "question": "What languages do you speak?",
       "keywords": [
-        "language",
-        "languages",
         "speak",
         "english",
         "urdu",
         "hindi",
         "punjabi",
         "bilingual",
-        "multilingual"
+        "multilingual",
+        "languages do you speak",
+        "what languages do you speak",
+        "spoken languages",
+        "language skills",
+        "mother tongue",
+        "native language",
+        "first language",
+        "languages you speak"
       ],
       "answer": "<b>Languages:</b> English (Conversational), Urdu (Native), Hindi (Spoken), Punjabi."
     },
@@ -513,7 +555,16 @@
         "bootcamp",
         "mentorship",
         "credential",
-        "credentials"
+        "credentials",
+        "google ai essentials",
+        "google ai",
+        "ai essentials",
+        "ct state",
+        "charter oak",
+        "coursera",
+        "ai courses",
+        "chatbot course",
+        "ai certificate"
       ],
       "answer": "<b>AI &amp; Cloud Programs</b><br>• AI Professional Certificate — CT State Community College (2026)<br>• Google AI Essentials — Charter Oak State College (2026)<br><br><b>Data Analytics &amp; Tech</b><br>• AI &amp; Data Science 6-Month Mentorship (2024)<br>• Data Analytics &amp; Business Intelligence (2024)<br>• Python Programming, WordPress, Freelancing, Communication &amp; Soft Skills<br><br><b>LinkedIn Learning (2026)</b><br>• Hands-On AI: Building Your First Chatbot<br>• Python for Data Science &amp; Machine Learning<br>• SQL Essential Training<br>• Statistics Foundations"
     },
@@ -533,7 +584,10 @@
         "proficiency",
         "competencies",
         "technical skills",
-        "what can you do"
+        "what can you do",
+        "programming languages",
+        "coding languages",
+        "which languages do you code"
       ],
       "answer": "<b>Technical skills:</b><br>• <b>Languages:</b> Python (Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn), SQL (SQLite databases), HTML, CSS, basic JavaScript<br>• <b>BI &amp; Analytics:</b> Power BI, Tableau, MS Excel, Exploratory Data Analysis (EDA)<br>• <b>ML &amp; AI:</b> Machine Learning, Hugging Face, Gradio<br>• <b>Tools:</b> VS Code, Git/GitHub"
     },
@@ -554,7 +608,7 @@
         "case studies",
         "what have you built"
       ],
-      "answer": "<b>Projects:</b><br><b>1) Portfolio FAQ Chatbot</b> (HTML, CSS, JavaScript, JSON): an interactive recruiter assistant deployed on GitHub Pages.<br><br><b>2) Titanic Survival Analysis</b> (Tableau): survival patterns by sex, class, age group and family size.<br><br><b>3) World Population Analysis</b> (Tableau): global population trends from 1970 to 2022.<br><br>Code: <a href='https://github.com/uasamsh' target='_blank'>github.com/uasamsh</a>"
+      "answer": "<b>Projects:</b><br><b>1) Portfolio FAQ Chatbot</b> (HTML, CSS, JavaScript, JSON): an interactive recruiter assistant deployed on GitHub Pages.<br><br><b>2) Titanic Survival Analysis</b> (Python + Tableau): survival patterns by sex, class, age group and family size.<br><br><b>3) World Population Analysis</b> (Python + Tableau): global population trends from 1970 to 2022.<br><br>Code: <a href='https://github.com/uasamsh' target='_blank'>github.com/uasamsh</a>"
     },
     {
       "id": "proj_titanic",
@@ -676,7 +730,11 @@
         "spreadsheet",
         "spreadsheets",
         "ms excel",
-        "google sheets"
+        "google sheets",
+        "pivot",
+        "vlookup",
+        "xlookup",
+        "excel formulas"
       ],
       "answer": "<b>MS Excel:</b> Uzma uses Excel for data cleaning, formulas, pivot tables and basic dashboards.",
       "priority": 15
@@ -772,7 +830,8 @@
         "prompts",
         "ai skills"
       ],
-      "answer": "Uzma completed Google AI Essentials (2026), the AI Professional Certificate from CT State Community College (2026) and LinkedIn Learning's <i>Hands-On AI: Building Your First Chatbot</i>. She also built this FAQ chatbot."
+      "answer": "Uzma completed Google AI Essentials (2026), the AI Professional Certificate from CT State Community College (2026) and LinkedIn Learning's <i>Hands-On AI: Building Your First Chatbot</i>. She also built this FAQ chatbot.",
+      "priority": 5
     },
     {
       "id": "beh_deadline",
@@ -917,7 +976,8 @@
         "Show me your projects",
         "Tell me about your experience",
         "What are your certifications?",
-        "How can I contact you?"
+        "How can I contact you?",
+        "Behavioral questions"
       ]
     }
   ]
