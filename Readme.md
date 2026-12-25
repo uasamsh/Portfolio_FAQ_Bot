@@ -2,6 +2,8 @@
 
 An interactive, recruiter-friendly **Portfolio FAQ Chatbot** built with **HTML, CSS, JavaScript, and JSON**, deployed live on GitHub Pages. A floating **`Live Chat`** widget lets recruiters ask about Uzma's background, target roles, work authorization, skills, projects, resume, and contact details.
 
+![Portfolio website](Portfolio_Website.png)
+
 ## Live Demo
 
 * [**Open Live Chat**](https://uasamsh.github.io/Portfolio_FAQ_Bot/)
@@ -9,19 +11,12 @@ An interactive, recruiter-friendly **Portfolio FAQ Chatbot** built with **HTML, 
 ## Features
 
 * **Clickable Skill Badges:** Every core skill badge (`Python`, `SQL`, `Power BI`, `Tableau`, `MS Excel`, `Machine Learning`, `HTML / CSS / JS`, `Git & GitHub`) links directly to Uzma's practice work and repositories on GitHub.
-
 * **Floating Toggle Widget:** Clean bottom-right `Live Chat` button that opens and closes the chat window.
-
 * **Quick-Action Buttons:** One click for **About**, **Target Roles**, **Education**, **Skills**, **Projects**, **Experience**, **Certifications**, **Resume**, and **Contact**.
-
 * **50 Ready Answers:** profile, hiring (including no-relocation policy), education, experience (including current role), skills, projects, certifications, and behavioral questions.
-
 * **Keyword Scoring:** each question is matched against keywords in `portfolio_data.json` and the best match wins, so recruiters can type natural questions.
-
 * **Clickable Topic Menus:** type `help` to see topics and click a suggested question.
-
 * **Dynamic JSON Knowledge Base:** all answers live in `portfolio_data.json`, so updates do not require changing the chatbot logic.
-
 * **Responsive Design:** Works on desktop and mobile browsers.
 
 ## Project Structure
@@ -31,7 +26,7 @@ Portfolio_FAQ_Bot/
 ├── index.html             # Page, clickable skill badges, chat widget, and matching logic
 ├── portfolio_data.json    # All answers and keywords (single source of truth)
 ├── Uzma_Ejaz_Resume.pdf   # Resume linked from the page and the chatbot
-├── portfolio_website.png  # Screenshot used in this README
+├── Portfolio_Website.png  # Screenshot used in this README
 ├── LICENSE
 └── README.md
 ```
