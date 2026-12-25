@@ -1,0 +1,905 @@
+{
+  "name": "Uzma Ejaz",
+  "title": "Entry-Level Data Analyst | Junior Data Scientist",
+  "contact": {
+    "email": "uzmaejaz1408@gmail.com",
+    "github": "https://github.com/uasamsh",
+    "linkedin": "https://www.linkedin.com/in/uzma-ejaz/",
+    "live_demo": "https://uasamsh.github.io/Portfolio_FAQ_Bot/",
+    "resume": "Uzma_Ejaz_Resume.pdf"
+  },
+  "faq": [
+    {
+      "id": "about",
+      "category": "profile",
+      "question": "About Uzma",
+      "keywords": [
+        "=about",
+        "=about you",
+        "about uzma",
+        "about yourself",
+        "tell me about yourself",
+        "introduce yourself",
+        "who are you",
+        "who is uzma",
+        "your background",
+        "your summary",
+        "overview"
+      ],
+      "answer": "<b>Uzma Ejaz</b> is an Entry-Level Data Analyst and Junior Data Scientist.<br>She holds a Master of Computer Science (2-year 2023, CGPA 3.27/4.0) and a BA in Economics (4-year mathematics &amp; statistics), and brings 11 years of teaching experience.<br>Her technical skills include Python, SQL, Power BI, Tableau, Excel, and basic machine learning. She also earned a 5.0-star client rating on Upwork for a data collection project supporting machine learning model training.<br>Ask about her projects, skills, or resume."
+    },
+    {
+      "id": "target_roles",
+      "category": "hiring",
+      "question": "What roles are you looking for?",
+      "keywords": [
+        "target role",
+        "target roles",
+        "what role",
+        "what roles",
+        "roles are you",
+        "looking for",
+        "seeking",
+        "job title",
+        "position",
+        "type of role",
+        "open to",
+        "work arrangement",
+        "work setup",
+        "hybrid",
+        "onsite",
+        "on site",
+        "remote",
+        "opportunities"
+      ],
+      "answer": "<b>Target roles:</b> Entry-Level Data Analyst, Junior Data Scientist.<br><b>Work arrangement:</b> Remote, Hybrid, or On-site.<br>Uzma is a US Permanent Resident based in the USA.",
+      "priority": 10
+    },
+    {
+      "id": "work_auth",
+      "category": "hiring",
+      "question": "Do you need visa sponsorship?",
+      "keywords": [
+        "authorized",
+        "authorised",
+        "authorization",
+        "authorisation",
+        "visa",
+        "sponsor",
+        "sponsorship",
+        "green card",
+        "permanent resident",
+        "resident",
+        "citizen",
+        "citizenship",
+        "eligible to work",
+        "legally",
+        "work permit",
+        "immigration"
+      ],
+      "answer": "<b>Work authorization:</b> Uzma is a US Permanent Resident. She is authorized to work in the US and does not need visa sponsorship.",
+      "priority": 10
+    },
+    {
+      "id": "location",
+      "category": "hiring",
+      "question": "Where are you located?",
+      "keywords": [
+        "located",
+        "location",
+        "where are you",
+        "where do you live",
+        "where are you based",
+        "based in",
+        "city",
+        "commute",
+        "time zone",
+        "timezone"
+      ],
+      "answer": "Uzma is based in Connecticut, USA. She is not willing to relocate, and is open to <b>Remote</b> roles or <b>Hybrid / On-site</b> roles within commuting distance."
+    },
+    {
+      "id": "availability",
+      "category": "hiring",
+      "question": "When can you start?",
+      "keywords": [
+        "available",
+        "availability",
+        "start date",
+        "when can you start",
+        "how soon",
+        "notice period",
+        "immediately",
+        "full time",
+        "part time",
+        "contract",
+        "employment type",
+        "type of employment",
+        "temp",
+        "internship"
+      ],
+      "answer": "Uzma is actively seeking entry-level roles. For start date and employment type (full-time), please email her at uzmaejaz1408@gmail.com.",
+      "priority": 10
+    },
+    {
+      "id": "salary",
+      "category": "hiring",
+      "question": "What are your salary expectations?",
+      "keywords": [
+        "salary",
+        "compensation",
+        "pay",
+        "expectation",
+        "expectations",
+        "hourly",
+        "how much",
+        "rate",
+        "package"
+      ],
+      "answer": "Uzma's salary expectation depends on the role, location and total compensation. She is happy to discuss it during the interview process.",
+      "priority": 10
+    },
+    {
+      "id": "resume",
+      "category": "hiring",
+      "question": "Show me your resume",
+      "keywords": [
+        "resume",
+        "resumes",
+        "cv",
+        "curriculum vitae",
+        "download",
+        "pdf"
+      ],
+      "answer": "<b>Resume:</b> <a href='Uzma_Ejaz_Resume.pdf' target='_blank'>Download Uzma's resume (PDF)</a><br>You can also see her <a href='https://www.linkedin.com/in/uzma-ejaz/' target='_blank'>LinkedIn</a> and <a href='https://github.com/uasamsh' target='_blank'>GitHub</a>.",
+      "priority": 10
+    },
+    {
+      "id": "contact",
+      "category": "hiring",
+      "question": "How can I contact you?",
+      "keywords": [
+        "contact",
+        "email",
+        "e mail",
+        "phone",
+        "reach",
+        "get in touch",
+        "message you",
+        "schedule an interview",
+        "set up an interview",
+        "connect with you",
+        "call you",
+        "hire you",
+        "hire her",
+        "hiring"
+      ],
+      "answer": "<b>Contact Information:</b><br><b>Email:</b> <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a><br><b>LinkedIn:</b> <a href='https://www.linkedin.com/in/uzma-ejaz/' target='_blank'>https://www.linkedin.com/in/uzma-ejaz/</a>",
+      "priority": 10
+    },
+    {
+      "id": "github",
+      "category": "hiring",
+      "question": "What is your GitHub?",
+      "keywords": [
+        "github",
+        "git hub",
+        "repository",
+        "repositories",
+        "repo",
+        "source code",
+        "code samples",
+        "see your code",
+        "code"
+      ],
+      "answer": "<b>GitHub:</b> <a href='https://github.com/uasamsh' target='_blank'>https://github.com/uasamsh</a><br>Live chatbot demo: <a href='https://uasamsh.github.io/Portfolio_FAQ_Bot/' target='_blank'>https://uasamsh.github.io/Portfolio_FAQ_Bot/</a>",
+      "priority": 5
+    },
+    {
+      "id": "linkedin",
+      "category": "hiring",
+      "question": "What is your LinkedIn?",
+      "keywords": [
+        "linkedin",
+        "linked in",
+        "linkedin profile"
+      ],
+      "answer": "<b>LinkedIn:</b> <a href='https://www.linkedin.com/in/uzma-ejaz/' target='_blank'>https://www.linkedin.com/in/uzma-ejaz/</a>",
+      "priority": 5
+    },
+    {
+      "id": "education",
+      "category": "profile",
+      "question": "What is your education?",
+      "keywords": [
+        "education",
+        "degree",
+        "degrees",
+        "cgpa",
+        "gpa",
+        "university",
+        "college",
+        "study",
+        "studied",
+        "qualification",
+        "qualifications",
+        "master",
+        "masters",
+        "mcs",
+        "bachelor",
+        "academic",
+        "graduated"
+      ],
+      "answer": "<b>Education:</b><br>• <b>Master of Computer Science (2-Year MCS), 2023</b> — CGPA 3.27/4.0<br>• <b>Bachelor of Arts in Economics (4-Year), 2017</b> — Mathematics &amp; Statistics in Economics"
+    },
+    {
+      "id": "experience",
+      "category": "profile",
+      "question": "Tell me about your experience",
+      "keywords": [
+        "experience",
+        "work history",
+        "employment",
+        "previous job",
+        "past job",
+        "career",
+        "upwork",
+        "freelance",
+        "freelancing",
+        "worked",
+        "where have you worked",
+        "work experience",
+        "employed",
+        "currently employed",
+        "current job",
+        "current employer",
+        "last job",
+        "latest job",
+        "current role"
+      ],
+      "answer": "<b>Experience:</b><br>• <b>Administrative Support</b><br>Martin Kellogg Middle School, Newington Public Schools (Dec 16, 2026–Present)<br><br>• <b>Freelance Data Analyst — Machine Learning Data Support</b><br>Upwork (Remote, Apr–May 2026): collected, extracted and validated structured datasets for ML model training; 5.0-star client rating.<br><br>• <b>Data Analytics Training &amp; Portfolio Development</b><br>Self-directed (2023–2026)<br><br>• <b>Classroom Teacher (Nursery to Grade 5)</b><br>Pakistan, 11 years of experience"
+    },
+    {
+      "id": "current_employment",
+      "category": "profile",
+      "question": "Are you currently employed?",
+      "keywords": [
+        "currently employed",
+        "are you employed",
+        "working right now",
+        "currently working",
+        "current job",
+        "present job",
+        "do you have a job",
+        "employed",
+        "employment status",
+        "current role",
+        "current employer"
+      ],
+      "answer": "<b>Yes, currently employed:</b> Uzma is working in an <b>Administrative Support</b> role at <b>Martin Kellogg Middle School</b> (Newington Public Schools, Newington, CT) since <b>December 16, 2026</b>.<br>She is actively seeking entry-level <b>Data Analyst</b> or <b>Junior Data Scientist</b> roles (Remote, Hybrid, or On-site).",
+      "priority": 15
+    },
+    {
+      "id": "remote_exp",
+      "category": "profile",
+      "question": "Do you have remote work experience?",
+      "keywords": [
+        "remote experience",
+        "remote work experience",
+        "worked remotely",
+        "work remotely",
+        "experience working remotely",
+        "remote freelance",
+        "work from home"
+      ],
+      "answer": "Yes. Uzma worked remotely as a freelance data analyst on Upwork (Apr–May 2026), collecting, extracting and validating datasets for ML model training, and earned a 5.0-star client rating.",
+      "priority": 15
+    },
+    {
+      "id": "industry_exp",
+      "category": "profile",
+      "question": "Do you have industry experience?",
+      "keywords": [
+        "industry experience",
+        "professional experience",
+        "full time experience",
+        "years of experience",
+        "how many years",
+        "no experience",
+        "lack of experience",
+        "real world experience",
+        "real-world experience",
+        "experienced enough"
+      ],
+      "answer": "Uzma is entry-level. Her hands-on data experience includes a remote freelance project on Upwork (5.0 rating), portfolio projects on GitHub (Tableau dashboards and a chatbot), and 11 years of professional teaching experience that built strong communication and planning skills.",
+      "priority": 15
+    },
+    {
+      "id": "career_change",
+      "category": "profile",
+      "question": "Why did you move from teaching to data?",
+      "keywords": [
+        "teacher",
+        "teaching",
+        "career change",
+        "career switch",
+        "switch careers",
+        "transition",
+        "changing careers",
+        "pivot",
+        "why data",
+        "why data analytics",
+        "why did you leave",
+        "why data science",
+        "background in education"
+      ],
+      "answer": "After 11 years as a classroom teacher, Uzma completed her Master of Computer Science (2023) and trained in data analytics, building on a BA in Economics with mathematics and statistics. Teaching gave her skills she uses in data work: explaining complex ideas simply, patience, planning and presenting clearly to different audiences.",
+      "priority": 12
+    },
+    {
+      "id": "why_hire",
+      "category": "hiring",
+      "question": "Why should we hire you?",
+      "keywords": [
+        "why should we hire",
+        "why hire",
+        "what makes you",
+        "what makes you different",
+        "unique",
+        "stand out",
+        "bring to the team",
+        "what can you offer",
+        "selling point",
+        "best candidate",
+        "good fit",
+        "value you"
+      ],
+      "answer": "• A solid base: MCS (2023) plus a BA in Economics with statistics.<br>• A practical toolkit: Python, SQL, Power BI, Tableau, Excel and machine learning.<br>• Proof of work: GitHub projects and a 5.0-star Upwork rating.<br>• Clear communication from 11 years of teaching, useful for explaining insights to non-technical people.<br>• A steady learner with certifications completed through 2026.",
+      "priority": 12
+    },
+    {
+      "id": "strengths",
+      "category": "behavioral",
+      "question": "What are your strengths?",
+      "keywords": [
+        "strength",
+        "strengths",
+        "good at",
+        "best at",
+        "strong at",
+        "excel at"
+      ],
+      "answer": "Uzma's strengths are explaining complex ideas simply, structured problem solving, attention to detail in data validation, and steady self-directed learning across Python, SQL, BI tools and machine learning.",
+      "priority": 12
+    },
+    {
+      "id": "weakness",
+      "category": "behavioral",
+      "question": "What is your weakness?",
+      "keywords": [
+        "weakness",
+        "weaknesses",
+        "area to improve",
+        "areas to improve",
+        "growth area",
+        "greatest weakness",
+        "limitation"
+      ],
+      "answer": "Uzma is early in her data career and has limited full-time industry experience. She addresses this with portfolio projects, regular practice and by learning quickly from feedback.",
+      "priority": 12
+    },
+    {
+      "id": "soft_skills",
+      "category": "behavioral",
+      "question": "What soft skills do you have?",
+      "keywords": [
+        "soft skill",
+        "soft skills",
+        "communication",
+        "communicate",
+        "presentation",
+        "presenting",
+        "non technical",
+        "stakeholder",
+        "stakeholders",
+        "teamwork",
+        "team player",
+        "collaborate",
+        "collaboration",
+        "leadership"
+      ],
+      "answer": "Communication and teamwork are Uzma's core soft skills. As a teacher for 11 years she explained ideas to students and parents, planned work, and led a classroom. She also completed a Communication &amp; Soft Skills course.",
+      "priority": 12
+    },
+    {
+      "id": "goals",
+      "category": "hiring",
+      "question": "What are your career goals?",
+      "keywords": [
+        "career goal",
+        "career goals",
+        "five years",
+        "5 years",
+        "long term",
+        "where do you see",
+        "future plans",
+        "goals",
+        "ambition",
+        "growth"
+      ],
+      "answer": "Uzma wants to start as an Entry-Level Data Analyst or Junior Data Scientist and keep growing her skills in analytics, SQL, BI and applied machine learning by working on real business problems.",
+      "priority": 12
+    },
+    {
+      "id": "learning",
+      "category": "behavioral",
+      "question": "How do you keep learning?",
+      "keywords": [
+        "learn new",
+        "keep learning",
+        "stay updated",
+        "upskill",
+        "self taught",
+        "self learning",
+        "how do you learn",
+        "continuous learning"
+      ],
+      "answer": "Uzma learns through structured courses and hands-on projects: a data analytics training and portfolio from 2023 to 2026, plus 2026 certifications in AI, Python for Data Science and ML, SQL and Statistics.",
+      "priority": 12
+    },
+    {
+      "id": "languages",
+      "category": "profile",
+      "question": "What languages do you speak?",
+      "keywords": [
+        "language",
+        "languages",
+        "speak",
+        "english",
+        "urdu",
+        "hindi",
+        "punjabi",
+        "bilingual",
+        "multilingual"
+      ],
+      "answer": "<b>Languages:</b> English (Conversational), Urdu (Native), Hindi (Spoken), Punjabi."
+    },
+    {
+      "id": "references",
+      "category": "hiring",
+      "question": "Do you have references?",
+      "keywords": [
+        "reference",
+        "references",
+        "referee",
+        "recommendation letter",
+        "recommendations"
+      ],
+      "answer": "References are available on request. Please email Uzma at uzmaejaz1408@gmail.com.",
+      "priority": 12
+    },
+    {
+      "id": "certifications",
+      "category": "profile",
+      "question": "What are your certifications?",
+      "keywords": [
+        "certif",
+        "certification",
+        "certifications",
+        "certificate",
+        "certificates",
+        "course",
+        "courses",
+        "training",
+        "linkedin learning",
+        "bootcamp",
+        "mentorship",
+        "credential",
+        "credentials"
+      ],
+      "answer": "<b>AI &amp; Cloud Programs</b><br>• AI Professional Certificate — CT State Community College (2026)<br>• Google AI Essentials — Charter Oak State College (2026)<br><br><b>Data Analytics &amp; Tech</b><br>• AI &amp; Data Science 6-Month Mentorship (2024)<br>• Data Analytics &amp; Business Intelligence (2024)<br>• Python Programming, WordPress, Freelancing, Communication &amp; Soft Skills<br><br><b>LinkedIn Learning (2026)</b><br>• Hands-On AI: Building Your First Chatbot<br>• Python for Data Science &amp; Machine Learning<br>• SQL Essential Training<br>• Statistics Foundations"
+    },
+    {
+      "id": "skills",
+      "category": "tools",
+      "question": "What are your skills?",
+      "keywords": [
+        "skill",
+        "skills",
+        "tech stack",
+        "technologies",
+        "tools",
+        "programming",
+        "software",
+        "stack",
+        "proficiency",
+        "competencies",
+        "technical skills",
+        "what can you do"
+      ],
+      "answer": "<b>Technical skills:</b><br>• <b>Languages:</b> Python (Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn), SQL (SQLite databases), HTML, CSS, basic JavaScript<br>• <b>BI &amp; Analytics:</b> Power BI, Tableau, MS Excel, Exploratory Data Analysis (EDA)<br>• <b>ML &amp; AI:</b> Machine Learning, Hugging Face, Gradio<br>• <b>Tools:</b> VS Code, Git/GitHub"
+    },
+    {
+      "id": "projects",
+      "category": "profile",
+      "question": "Show me your projects",
+      "keywords": [
+        "project",
+        "projects",
+        "portfolio",
+        "dashboard",
+        "dashboards",
+        "work sample",
+        "work samples",
+        "portfolio projects",
+        "case study",
+        "case studies",
+        "what have you built"
+      ],
+      "answer": "<b>Projects:</b><br><b>1) Portfolio FAQ Chatbot</b> (HTML, CSS, JavaScript, JSON): an interactive recruiter assistant deployed on GitHub Pages.<br><br><b>2) Titanic Survival Analysis</b> (Tableau): survival patterns by sex, class, age group and family size.<br><br><b>3) World Population Analysis</b> (Tableau): global population trends from 1970 to 2022.<br><br>Code: <a href='https://github.com/uasamsh' target='_blank'>github.com/uasamsh</a>"
+    },
+    {
+      "id": "proj_titanic",
+      "category": "profile",
+      "question": "Tell me about the Titanic project",
+      "keywords": [
+        "titanic",
+        "survival",
+        "survival analysis",
+        "survived"
+      ],
+      "answer": "<b>Titanic Survival Analysis (Python + Tableau):</b><br>Cleaned the classic Titanic dataset (<b>891 passengers</b>) and analyzed survival using Python (pandas, NumPy, matplotlib) and an interactive Tableau dashboard.<br><br><b>Key Findings (Overall survival: 38.4%, 342/891):</b><br>• <b>Sex:</b> Women <b>74.2%</b> vs. Men <b>18.9%</b><br>• <b>Class:</b> 1st <b>63.0%</b>, 2nd <b>47.3%</b>, 3rd <b>24.2%</b><br>• <b>Class &amp; Sex:</b> 1st-class women <b>96.8%</b> vs. 3rd-class women <b>50.0%</b><br>• <b>Age:</b> Children (0–12) <b>57.5%</b> vs. Adults (18–59) <b>36.4%</b><br>• <b>Family:</b> Small (2–4) <b>57.9%</b>, Alone <b>30.4%</b>, Large (5+) <b>16.1%</b><br><br><b>Data Cleaning &amp; Features:</b> Imputed 177 missing ages (median by title &amp; class), filled 2 Embarked rows with Southampton, replaced sparse Cabin with Deck &amp; Has_Cabin, and added 11 engineered columns.<br><b>Tools:</b> Python (pandas, NumPy, matplotlib), Jupyter, Tableau Public.<br><a href='https://github.com/uasamsh/UPDATED_PROJECTS/tree/main/Tableau_Projects/Titanic_Project_updated' target='_blank'>View project &amp; dashboard on GitHub →</a>",
+      "priority": 20
+    },
+    {
+      "id": "proj_world",
+      "category": "profile",
+      "question": "Tell me about the World Population project",
+      "keywords": [
+        "world population",
+        "population",
+        "demographic",
+        "demographics",
+        "1970",
+        "2022"
+      ],
+      "answer": "<b>World Population Analysis (1970–2022 | Python + Tableau):</b><br>Cleaned and analyzed global population data across <b>234 countries and territories</b> (1970–2022), built <b>7 Python charts</b>, and rebuilt them as <b>7 Tableau sheets</b> plus a <b>1200×800 executive dashboard</b>.<br><br><b>Key Findings:</b><br>• <b>Global Growth:</b> <b>3.69B</b> (1970) to <b>7.97B</b> (2022), up <b>115.8%</b><br>• <b>Concentration:</b> China (<b>17.88%</b>) &amp; India (<b>17.77%</b>) hold <b>35.65%</b>; Top 10 hold <b>57.30%</b><br>• <b>Size Tiers:</b> 14 countries &gt;100M; 74 territories &lt;1M<br>• <b>China vs. India:</b> China +73.4%, India +154.2% since 1970 (gap shrank from ~265M to under 9M)<br>• <b>Density:</b> Macau (<b>23,172/km²</b>), Monaco &amp; Singapore lead<br>• <b>Decline:</b> 15 countries/territories shrinking, led by Ukraine<br><br><b>Data Cleaning:</b> Preserved Namibia's <code>NA</code> code with <code>keep_default_na=False</code>, converted percentages to numeric, added exact populations &amp; Population_Tier/Density_Category/Growth_Status columns.<br><b>Tools:</b> Python (pandas, NumPy, matplotlib), Jupyter, Tableau Public.<br><a href='https://github.com/uasamsh/UPDATED_PROJECTS/tree/main/Tableau_Projects/World-Population-Analysis-Project' target='_blank'>View project &amp; dashboard on GitHub →</a>",
+      "priority": 20
+    },
+    {
+      "id": "proj_chatbot",
+      "category": "profile",
+      "question": "How does this chatbot work?",
+      "keywords": [
+        "chatbot",
+        "chat bot",
+        "faq bot",
+        "this bot",
+        "this chatbot",
+        "who built",
+        "how did you build",
+        "github pages",
+        "how does this work",
+        "how was this built",
+        "portfolio website"
+      ],
+      "answer": "<b>Portfolio FAQ Chatbot</b><br>Built by <b>Uzma</b> with HTML, CSS, JavaScript, and JSON, and hosted free on <b>GitHub Pages</b>.<br><br>It matches keywords in your question against answers stored in <code>portfolio_data.json</code>, so she can update answers without changing the code.<br><br><b>Key Features:</b><br>• <b>Ready Answers:</b> Profile, hiring (target roles, work authorization, location, salary, resume PDF, contact), skills, and projects.<br><br>• <b>Keyword Scoring &amp; Topic Menus:</b> Matches natural questions and suggests clickable follow-ups.<br><br><a href='https://github.com/uasamsh/Portfolio_FAQ_Bot' target='_blank'>View source code on GitHub →</a>"
+    },
+    {
+      "id": "python",
+      "category": "tools",
+      "question": "Do you know Python?",
+      "keywords": [
+        "python",
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "seaborn",
+        "scikit",
+        "sklearn",
+        "jupyter",
+        "notebook",
+        "notebooks",
+        "csv",
+        "read csv",
+        "read a csv",
+        "read_csv"
+      ],
+      "answer": "<b>Python:</b> Uzma uses Pandas and NumPy for data cleaning and analysis, Matplotlib and Seaborn for charts, and Scikit-Learn for machine learning, mostly in Jupyter notebooks. She completed LinkedIn Learning's <i>Python for Data Science &amp; Machine Learning</i> (2026).",
+      "priority": 15
+    },
+    {
+      "id": "sql",
+      "category": "tools",
+      "question": "Do you know SQL?",
+      "keywords": [
+        "sql",
+        "sqlite",
+        "database",
+        "databases",
+        "mysql",
+        "postgres",
+        "postgresql",
+        "query",
+        "queries",
+        "rdbms"
+      ],
+      "answer": "<b>SQL:</b> Uzma works with SQL on SQLite databases (filtering, joins, grouping, aggregation, subqueries) and completed LinkedIn Learning's <i>SQL Essential Training</i> (2026).",
+      "priority": 15
+    },
+    {
+      "id": "powerbi",
+      "category": "tools",
+      "question": "Do you know Power BI?",
+      "keywords": [
+        "power bi",
+        "powerbi"
+      ],
+      "answer": "<b>Power BI:</b> one of Uzma's core tools. She builds interactive dashboards with data modelling and DAX measures, and learned it in her Data Analytics &amp; Business Intelligence training (2024).",
+      "priority": 15
+    },
+    {
+      "id": "tableau",
+      "category": "tools",
+      "question": "Do you know Tableau?",
+      "keywords": [
+        "tableau",
+        "tableau public"
+      ],
+      "answer": "<b>Tableau:</b> Uzma built interactive Tableau dashboards for her Titanic Survival and World Population projects.",
+      "priority": 15
+    },
+    {
+      "id": "excel",
+      "category": "tools",
+      "question": "Do you know Excel?",
+      "keywords": [
+        "excel",
+        "spreadsheet",
+        "spreadsheets",
+        "ms excel",
+        "google sheets"
+      ],
+      "answer": "<b>MS Excel:</b> Uzma uses Excel for data cleaning, formulas, pivot tables and basic dashboards.",
+      "priority": 15
+    },
+    {
+      "id": "ml_skill",
+      "category": "tools",
+      "question": "Do you know machine learning?",
+      "keywords": [
+        "machine learning",
+        "ml",
+        "predictive",
+        "predictive modeling",
+        "predictive modelling",
+        "hugging face",
+        "gradio",
+        "scikit learn model"
+      ],
+      "answer": "<b>Machine learning:</b> Uzma uses Scikit-Learn for classification and regression, including train/test splits, model comparison and evaluation (precision, recall, ROC-AUC). She also uses Hugging Face and Gradio for simple demos.",
+      "priority": 15
+    },
+    {
+      "id": "stats_skill",
+      "category": "tools",
+      "question": "Do you know statistics?",
+      "keywords": [
+        "statistic",
+        "statistics",
+        "statistical",
+        "stats"
+      ],
+      "answer": "<b>Statistics:</b> Uzma studied mathematics and statistics in her Economics degree and completed LinkedIn Learning's <i>Statistics Foundations</i> (2026).",
+      "priority": 15
+    },
+    {
+      "id": "git",
+      "category": "tools",
+      "question": "Do you use Git and GitHub?",
+      "keywords": [
+        "git",
+        "git and github",
+        "version control",
+        "commits",
+        "pull request"
+      ],
+      "answer": "<b>Git &amp; GitHub:</b> Uzma uses Git for version control and GitHub to host her projects and deploy her portfolio with GitHub Pages: <a href='https://github.com/uasamsh' target='_blank'>github.com/uasamsh</a>"
+    },
+    {
+      "id": "cloud",
+      "category": "tools",
+      "question": "Do you know AWS, Azure or cloud tools?",
+      "keywords": [
+        "aws",
+        "azure",
+        "gcp",
+        "google cloud",
+        "cloud",
+        "snowflake",
+        "bigquery",
+        "redshift"
+      ],
+      "answer": "Cloud platforms such as AWS, Azure and GCP are not part of Uzma's listed skills yet. Her current stack is Python, SQL, Power BI, Tableau, Excel and machine learning. She is open to learning the tools a team uses."
+    },
+    {
+      "id": "bigdata",
+      "category": "tools",
+      "question": "Do you know Spark, Airflow or dbt?",
+      "keywords": [
+        "spark",
+        "pyspark",
+        "hadoop",
+        "airflow",
+        "dbt",
+        "big data",
+        "kafka",
+        "databricks"
+      ],
+      "answer": "Big-data and pipeline tools such as Spark, Airflow and dbt are not on Uzma's skills list yet. Her focus is analytics, BI and machine learning with Python and SQL."
+    },
+    {
+      "id": "ai_tools",
+      "category": "tools",
+      "question": "Do you use AI tools?",
+      "keywords": [
+        "llm",
+        "llms",
+        "chatgpt",
+        "generative ai",
+        "genai",
+        "ai tools",
+        "artificial intelligence",
+        "prompt",
+        "prompts",
+        "ai skills"
+      ],
+      "answer": "Uzma completed Google AI Essentials (2026), the AI Professional Certificate from CT State Community College (2026) and LinkedIn Learning's <i>Hands-On AI: Building Your First Chatbot</i>. She also built this FAQ chatbot."
+    },
+    {
+      "id": "beh_deadline",
+      "category": "behavioral",
+      "question": "How do you handle tight deadlines?",
+      "keywords": [
+        "deadline",
+        "deadlines",
+        "tight deadline",
+        "time management",
+        "prioritize",
+        "prioritise",
+        "prioritization",
+        "multiple tasks",
+        "under pressure",
+        "pressure"
+      ],
+      "answer": "Uzma clarifies what matters most, breaks work into small steps, delivers the key result first and communicates early if something is at risk. Planning lessons and managing a classroom for 11 years built this habit.",
+      "priority": 15
+    },
+    {
+      "id": "beh_mistake",
+      "category": "behavioral",
+      "question": "Tell me about a mistake you made",
+      "keywords": [
+        "mistake",
+        "mistakes",
+        "failure",
+        "fail",
+        "error you made",
+        "made an error",
+        "went wrong"
+      ],
+      "answer": "When Uzma finds an error she reports it quickly, fixes the root cause, and adds a check so it does not happen again, for example validating totals and data types before sharing results.",
+      "priority": 15
+    },
+    {
+      "id": "beh_unclear",
+      "category": "behavioral",
+      "question": "What do you do when requirements are unclear?",
+      "keywords": [
+        "unclear",
+        "ambiguous",
+        "requirements",
+        "vague",
+        "not clear",
+        "clarify",
+        "clarifying questions"
+      ],
+      "answer": "She asks clarifying questions first: what decision the analysis supports, who the audience is, which KPIs matter and the deadline. Then she confirms the plan in writing before building.",
+      "priority": 15
+    },
+    {
+      "id": "beh_feedback",
+      "category": "behavioral",
+      "question": "How do you handle feedback?",
+      "keywords": [
+        "feedback",
+        "criticism",
+        "constructive",
+        "disagree",
+        "disagreement",
+        "conflict"
+      ],
+      "answer": "Uzma welcomes feedback, asks questions to understand it, and applies it quickly. When opinions differ she uses data and clear explanations to find the best solution together.",
+      "priority": 15
+    },
+    {
+      "id": "beh_newtool",
+      "category": "behavioral",
+      "question": "How do you learn a new tool quickly?",
+      "keywords": [
+        "new tool",
+        "new tools",
+        "learn a new tool",
+        "learn new tools",
+        "new technology",
+        "new software",
+        "learn quickly",
+        "quick learner",
+        "adapt",
+        "adaptable"
+      ],
+      "answer": "She starts with the official documentation and a small hands-on project, then builds on it. This is how she added Power BI, Tableau, SQL and Scikit-Learn to her toolkit.",
+      "priority": 15
+    },
+    {
+      "id": "beh_team",
+      "category": "behavioral",
+      "question": "Do you work well in a team?",
+      "keywords": [
+        "work in a team",
+        "work well in a team",
+        "team environment",
+        "work independently",
+        "independent",
+        "self motivated",
+        "self-motivated"
+      ],
+      "answer": "Yes. Uzma works well both independently (self-directed training and freelance work) and in teams (classroom collaboration, clear communication, and sharing results).",
+      "priority": 15
+    },
+    {
+      "id": "menu_behavioral",
+      "category": "menu",
+      "question": "Behavioral questions",
+      "keywords": [
+        "behavioral questions",
+        "behavioural questions",
+        "hr questions",
+        "soft skill questions",
+        "behavioral interview"
+      ],
+      "answer": "Pick a behavioral question:",
+      "priority": 35,
+      "menu": "behavioral"
+    },
+    {
+      "id": "help",
+      "category": "menu",
+      "question": "What can you answer?",
+      "keywords": [
+        "=help",
+        "what can you do",
+        "what can you answer",
+        "what can i ask",
+        "topics",
+        "menu",
+        "options",
+        "how to use"
+      ],
+      "answer": "Here is what you can ask me:",
+      "priority": 30,
+      "links": [
+        "About Uzma",
+        "What roles are you looking for?",
+        "Do you need visa sponsorship?",
+        "Show me your resume",
+        "What is your education?",
+        "What are your skills?",
+        "Show me your projects",
+        "Tell me about your experience",
+        "What are your certifications?",
+        "How can I contact you?"
+      ]
+    }
+  ]
+}
