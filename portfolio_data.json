@@ -52,7 +52,7 @@
         "remote",
         "opportunities"
       ],
-      "answer": "<b>Target roles:</b> Entry-Level Data Analyst, Junior Data Scientist.<br><b>Work arrangement:</b> Remote, Hybrid, or On-site.<br>Uzma is a US Permanent Resident based in the USA.",
+      "answer": "<b>Target roles:</b> Entry-Level Data Analyst, Junior Data Scientist.<br><b>Work arrangement:</b> Remote, Hybrid, or On-site (within commuting distance in CT).<br>Uzma is a US Permanent Resident based in Connecticut, USA.",
       "priority": 10
     },
     {
@@ -97,6 +97,24 @@
         "timezone"
       ],
       "answer": "Uzma is based in Connecticut, USA. She is not willing to relocate, and is open to <b>Remote</b> roles or <b>Hybrid / On-site</b> roles within commuting distance."
+    },
+    {
+      "id": "relocation",
+      "category": "hiring",
+      "question": "Are you willing to relocate?",
+      "keywords": [
+        "relocate",
+        "relocation",
+        "willing to relocate",
+        "open to relocating",
+        "move for the job",
+        "move to another city",
+        "move to another state",
+        "moving",
+        "relocating"
+      ],
+      "answer": "<b>No, Uzma is not willing to relocate.</b> She is based in Connecticut, USA, and is open to <b>Remote</b> roles or <b>Hybrid / On-site</b> roles within commuting distance.",
+      "priority": 15
     },
     {
       "id": "availability",
@@ -583,7 +601,7 @@
         "how was this built",
         "portfolio website"
       ],
-      "answer": "<b>Portfolio FAQ Chatbot</b><br>Built by <b>Uzma</b> with HTML, CSS, JavaScript, and JSON, and hosted free on <b>GitHub Pages</b>.<br><br>It matches keywords in your question against answers stored in <code>portfolio_data.json</code>, so she can update answers without changing the code.<br><br><b>Key Features:</b><br>• <b>Ready Answers:</b> Profile, hiring (target roles, work authorization, location, salary, resume PDF, contact), skills, and projects.<br><br>• <b>Keyword Scoring &amp; Topic Menus:</b> Matches natural questions and suggests clickable follow-ups.<br><br><a href='https://github.com/uasamsh/Portfolio_FAQ_Bot' target='_blank'>View source code on GitHub →</a>"
+      "answer": "<b>Portfolio FAQ Chatbot</b><br>Built by <b>Uzma</b> with HTML, CSS, JavaScript, and JSON, and hosted free on <b>GitHub Pages</b>.<br><br>It matches keywords in your question against answers stored in <code>portfolio_data.json</code>, so she can update answers without changing the code.<br><br><b>Key Features:</b><br>• <b>Ready Answers:</b> Profile, hiring (target roles, work authorization, location, relocation, salary, resume PDF, contact), skills, and projects.<br><br>• <b>Keyword Scoring &amp; Topic Menus:</b> Matches natural questions and suggests clickable follow-ups.<br><br><a href='https://github.com/uasamsh/Portfolio_FAQ_Bot' target='_blank'>View source code on GitHub →</a>"
     },
     {
       "id": "python",
@@ -892,6 +910,7 @@
         "About Uzma",
         "What roles are you looking for?",
         "Do you need visa sponsorship?",
+        "Are you willing to relocate?",
         "Show me your resume",
         "What is your education?",
         "What are your skills?",
