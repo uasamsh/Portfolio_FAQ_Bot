@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Uzma Ejaz | Entry-Level Data Analyst &amp; Junior Data Scientist</title>
-  <meta name="description" content="Uzma Ejaz: entry-level data analyst and junior data scientist. Python, SQL, Power BI, Tableau, Excel and machine learning projects. US Permanent Resident, open to remote, hybrid or on-site roles." />
+  <meta name="description" content="Uzma Ejaz: entry-level data analyst and junior data scientist. Python, SQL, Power BI, Tableau, Excel and machine learning projects. US Permanent Resident, based in Connecticut, open to remote, hybrid or on-site roles within commuting distance." />
   <style>
     * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
     body {
@@ -80,6 +80,14 @@
       border-radius: 20px;
       font-size: 13px;
       font-weight: 500;
+    }
+    a.skill-pill {
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+    a.skill-pill:hover {
+      background: #dbeafe;
+      transform: translateY(-1px);
     }
     .chat-hint {
       margin-top: 28px;
@@ -231,7 +239,7 @@
   <div class="portfolio-wrapper">
     <div class="hero">
       <h1>Uzma Ejaz</h1>
-      <p class="subtitle">Entry-Level Data Analyst | Junior Data Scientist<br>Python • SQL • Power BI • Tableau • Machine Learning<br>US Permanent Resident • Open to Remote, Hybrid or On-site roles</p>
+      <p class="subtitle">Entry-Level Data Analyst | Junior Data Scientist<br>Python • SQL • Power BI • Tableau • Machine Learning<br>US Permanent Resident • Based in CT • Open to Remote, Hybrid or On-site roles</p>
       <div class="hero-links">
         <a href="https://github.com/uasamsh" target="_blank">GitHub Profile</a>
         <a href="https://www.linkedin.com/in/uzma-ejaz/" target="_blank" class="secondary">LinkedIn</a>
@@ -250,7 +258,7 @@
       <div class="card">
         <h3>Titanic Survival Analysis</h3>
         <p>Interactive Tableau dashboard analyzing survival patterns by sex, class, age group, and family size.</p>
-       <p style="margin-top:10px;"><a href="https://github.com/uasamsh/UPDATED_PROJECTS/tree/main/Tableau_Projects/Titanic_Project_updated" target="_blank" style="color:#1d4ed8; font-weight:600; text-decoration:none;">View dashboard →</a></p>
+        <p style="margin-top:10px;"><a href="https://github.com/uasamsh/UPDATED_PROJECTS/tree/main/Tableau_Projects/Titanic_Project_updated" target="_blank" style="color:#1d4ed8; font-weight:600; text-decoration:none;">View dashboard →</a></p>
       </div>
       <div class="card">
         <h3>World Population Analysis</h3>
@@ -261,17 +269,17 @@
 
     <h2 class="section-title">Core Skills</h2>
     <div class="skills-list">
-      <span class="skill-pill">Python</span>
-      <span class="skill-pill">SQL</span>
-      <span class="skill-pill">Power BI</span>
-      <span class="skill-pill">Tableau</span>
-      <span class="skill-pill">MS Excel</span>
-      <span class="skill-pill">Machine Learning</span>
-      <span class="skill-pill">HTML / CSS / JS</span>
-      <span class="skill-pill">Git &amp; GitHub</span>
+      <a class="skill-pill" href="https://github.com/uasamsh/Data_Science_And_Machine_Learning_Course" target="_blank">Python</a>
+      <a class="skill-pill" href="https://github.com/uasamsh/SQL-Practice" target="_blank">SQL</a>
+      <a class="skill-pill" href="https://github.com/uasamsh/Practice_Power-Bi" target="_blank">Power BI</a>
+      <a class="skill-pill" href="https://github.com/uasamsh/UPDATED_PROJECTS/tree/main/Tableau_Projects" target="_blank">Tableau</a>
+      <a class="skill-pill" href="https://github.com/uasamsh/Practice_MS_EXCEL" target="_blank">MS Excel</a>
+      <a class="skill-pill" href="https://github.com/uasamsh/Data_Science_And_Machine_Learning_Course" target="_blank">Machine Learning</a>
+      <a class="skill-pill" href="https://github.com/uasamsh/Practice_HTML_CSS_JavaScript" target="_blank">HTML / CSS / JS</a>
+      <a class="skill-pill" href="https://github.com/uasamsh?tab=repositories" target="_blank">Git &amp; GitHub</a>
     </div>
 
-    <p class="chat-hint">💡 Want to know more about my <b>education, experience, certifications</b> or <b>technical skills</b>? You can even ask interview-style questions about SQL, Python, statistics and machine learning. Click the <b>💬 Live Chat</b> button in the bottom-right corner!</p>
+    <p class="chat-hint">💡 Want to know more about my <b>education, experience, certifications</b> or <b>skills</b>? Click any skill badge above to view my practice work on GitHub, or click the <b>💬 Live Chat</b> button in the bottom-right corner!</p>
   </div>
 
   <!-- Floating Toggle Button -->
@@ -289,7 +297,7 @@
 
     <div class="chat-box" id="chatBox">
       <div class="message bot-msg">
-        Hi! I'm Uzma's Portfolio FAQ Bot. Ask me about her <b>background, target roles, work authorization, skills, projects, resume</b> or <b>contact details</b>. You can also ask <b>technical interview questions</b> (SQL, Python, statistics, ML, Power BI). Type <b>help</b> to see topics.
+        Hi! I'm Uzma's Portfolio FAQ Bot. Ask me about her <b>background, target roles, work authorization, skills, projects, resume</b> or <b>contact details</b>. Type <b>help</b> to see topics.
       </div>
     </div>
 
@@ -302,7 +310,6 @@
       <button onclick="sendQuick('Tell me about your experience')">Experience</button>
       <button onclick="sendQuick('What are your certifications?')">Certifications</button>
       <button onclick="sendQuick('Show me your resume')">Resume</button>
-      <button onclick="sendQuick('Technical questions')">Technical Q&amp;A</button>
       <button onclick="sendQuick('How can I contact you?')">Contact</button>
     </div>
 
@@ -407,7 +414,7 @@
       if (faq) return buildReply(faq);
 
       return "I'm not sure about that one. Try the topics below, or email Uzma at <a href='mailto:" + portfolioData.contact.email + "'>" + portfolioData.contact.email + "</a>." +
-        "<br>" + linkList(["About Uzma", "What roles are you looking for?", "What are your skills?", "Show me your projects", "Technical questions", "How can I contact you?"]);
+        "<br>" + linkList(["About Uzma", "What roles are you looking for?", "What are your skills?", "Show me your projects", "How can I contact you?"]);
     }
 
     function sendMessage() {
