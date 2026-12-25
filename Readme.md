@@ -31,6 +31,10 @@ Portfolio_FAQ_Bot/
 └── README.md
 ```
 
+## Updating the resume
+
+Replace `Uzma_Ejaz_Resume.pdf` with the new file and keep the same file name. The **Resume** button on the page and the chatbot's resume answer both open this file.
+
 ## How to add or edit a question
 
 Open `portfolio_data.json` and add an entry to the `faq` list:
@@ -47,7 +51,7 @@ Open `portfolio_data.json` and add an entry to the `faq` list:
 
 * `keywords`: words or phrases a visitor might type (lowercase). Longer phrases score higher than single words.
 * `priority` (optional): a number added to the score so a more specific answer wins over a general one.
-* Put the same `question` text in a test by asking it in the chat: it should return its own answer.
+* After adding an entry, type its `question` in the chat to check that it returns its own answer.
 
 ## Run locally
 
