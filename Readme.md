@@ -2,7 +2,7 @@
 
 An interactive, recruiter-friendly **Portfolio FAQ Chatbot** built with **HTML, CSS, JavaScript, and JSON**, deployed live on GitHub Pages. A floating **`Live Chat`** widget lets recruiters ask about Uzma's background, target roles, work authorization, skills, projects, resume and contact details, and even practice **technical interview questions** (SQL, Python, statistics, machine learning, Power BI, Tableau, Excel).
 
-![Portfolio website](Portfolio Website.png)
+![Portfolio website](Portfolio_Website.png)
 
 ## Live Demo
 - **[Open Live Chat](https://uasamsh.github.io/Portfolio_FAQ_Bot/)**
