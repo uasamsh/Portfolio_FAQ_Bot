@@ -13,7 +13,7 @@ An interactive, recruiter-friendly **Portfolio FAQ Chatbot** built with **HTML, 
 * **Clickable Skill Badges:** Every core skill badge (`Python`, `SQL`, `Power BI`, `Tableau`, `MS Excel`, `Machine Learning`, `HTML / CSS / JS`, `Git & GitHub`) links directly to Uzma's practice work and repositories on GitHub.
 * **Floating Toggle Widget:** Clean bottom-right `Live Chat` button that opens and closes the chat window.
 * **Quick-Action Buttons:** One click for **About**, **Target Roles**, **Education**, **Skills**, **Projects**, **Experience**, **Certifications**, **Resume**, and **Contact**.
-* **50 Ready Answers:** profile, hiring (including no-relocation policy), education, experience (including current role), skills, projects, certifications, and behavioral questions.
+* **72 Ready Answers:** profile, hiring (including no-relocation policy), education, experience (including current role), skills, projects, certifications, capabilities (what Uzma can do), achievements, career timeline, industry experience, and behavioral questions.
 * **Keyword Scoring:** each question is matched against keywords in `portfolio_data.json` and the best match wins, so recruiters can type natural questions.
 * **Clickable Topic Menus:** type `help` to see topics and click a suggested question.
 * **Dynamic JSON Knowledge Base:** all answers live in `portfolio_data.json`, so updates do not require changing the chatbot logic.
