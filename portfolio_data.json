@@ -979,6 +979,444 @@
         "How can I contact you?",
         "Behavioral questions"
       ]
+    },
+    {
+      "id": "capabilities",
+      "category": "profile",
+      "question": "What can Uzma do? What tasks can she perform?",
+      "keywords": [
+        "capabilities",
+        "capability",
+        "specific task",
+        "perform a task",
+        "perform a specific task",
+        "what tasks",
+        "tasks can",
+        "tasks do you",
+        "what can she do",
+        "what can uzma do",
+        "what can you do for",
+        "what work can",
+        "can she handle",
+        "can you handle",
+        "responsibilities",
+        "how can you help",
+        "how can she help",
+        "help our team",
+        "help us with",
+        "=what do you do"
+      ],
+      "answer": "<b>What Uzma can do for your team:</b><br>• <b>Collect, clean and validate data</b> (Python, Pandas, Excel; Upwork ML data project with a 5.0-star rating)<br>• <b>Explore data and find insights</b> (EDA, statistics, KPI reporting)<br>• <b>Build dashboards and reports</b> (Tableau, Power BI, Excel)<br>• <b>Write SQL queries</b> to pull and summarize data<br>• <b>Build simple machine learning models</b> (Scikit-Learn) and explain the results<br>• <b>Create web demos and chatbots</b> (HTML, CSS, JavaScript, Hugging Face, Gradio)<br>• <b>Explain results clearly</b> to non-technical people<br><br>Have a specific task in mind? Email Uzma at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a> and she will tell you how she can help.",
+      "priority": 25
+    },
+    {
+      "id": "data_collection",
+      "category": "tools",
+      "question": "Can you collect and structure data?",
+      "keywords": [
+        "data collection",
+        "collect data",
+        "collecting data",
+        "extract data",
+        "data extraction",
+        "data entry",
+        "structure data",
+        "structured data",
+        "structuring data",
+        "dataset preparation",
+        "prepare datasets"
+      ],
+      "answer": "Yes. On Upwork (Apr–May 2026) Uzma collected, extracted and structured real-world datasets for machine learning model training within tight 10-day deadlines, and checked the data for quality. She earned a 5.0-star client rating and endorsements for quality and clear communication.",
+      "priority": 12
+    },
+    {
+      "id": "data_cleaning",
+      "category": "tools",
+      "question": "How do you clean and validate data?",
+      "keywords": [
+        "data cleaning",
+        "clean data",
+        "clean the data",
+        "cleaning",
+        "data quality",
+        "data validation",
+        "validate data",
+        "missing data",
+        "missing values",
+        "handle missing",
+        "data wrangling",
+        "data preparation",
+        "messy data"
+      ],
+      "answer": "In her projects Uzma checks for missing values, duplicates, wrong data types and unusual values, then fixes or flags them and writes down each change in a cleaning log. Example: in the Titanic project 177 passengers had no age, so she estimated the age from the passenger's title and class and marked those rows, so the results stay transparent.",
+      "priority": 12
+    },
+    {
+      "id": "dashboards_reporting",
+      "category": "tools",
+      "question": "Can you build dashboards and reports?",
+      "keywords": [
+        "build dashboards",
+        "built dashboards",
+        "create dashboards",
+        "dashboard experience",
+        "kpi",
+        "kpis",
+        "kpi reporting",
+        "reporting",
+        "data visualization",
+        "data visualisation",
+        "visualization",
+        "visualisation",
+        "charts"
+      ],
+      "answer": "Yes. Uzma built interactive <b>Tableau and Power BI</b> dashboards (Titanic Survival and World Population, including an executive dashboard with headline KPIs), and also works with <b>Power BI</b> (DAX, Power Query) and <b>Excel</b> (pivot tables). KPI reporting is part of her skill set.",
+      "priority": 12
+    },
+    {
+      "id": "domain_industry",
+      "category": "hiring",
+      "question": "Do you have healthcare, insurance or finance experience?",
+      "keywords": [
+        "healthcare",
+        "health care",
+        "hospital",
+        "insurance",
+        "finance",
+        "financial",
+        "banking",
+        "bank",
+        "retail",
+        "industry knowledge",
+        "domain knowledge",
+        "domain experience",
+        "which industry",
+        "industries",
+        "medical"
+      ],
+      "answer": "Uzma's portfolio projects use public datasets (Titanic passengers and world population), and she has not yet worked in a specific industry such as healthcare, insurance or finance. She is ready to learn an industry's data, terms and rules on the job, and her skills in Python, SQL, Power BI, Tableau and Excel apply to any domain.",
+      "priority": 12
+    },
+    {
+      "id": "achievements",
+      "category": "profile",
+      "question": "What is your biggest achievement?",
+      "keywords": [
+        "achievement",
+        "achievements",
+        "accomplishment",
+        "accomplishments",
+        "proudest",
+        "proud of",
+        "biggest success",
+        "best work",
+        "greatest achievement"
+      ],
+      "answer": "• Earned a <b>5.0-star client rating</b> and endorsements for quality and clear communication on Upwork (ML data project delivered within tight 10-day deadlines).<br>• Completed a <b>Master of Computer Science</b> (CGPA 3.27/4.0) and 2026 AI and data analytics certifications.<br>• Built and published portfolio projects on GitHub: two Tableau dashboards and this chatbot.",
+      "priority": 12
+    },
+    {
+      "id": "motivation",
+      "category": "behavioral",
+      "question": "What motivates you?",
+      "keywords": [
+        "motivate",
+        "motivates",
+        "motivation",
+        "passion",
+        "passionate",
+        "why are you interested",
+        "what excites you",
+        "interested in data"
+      ],
+      "answer": "Uzma is motivated by turning data into clear answers that help people make decisions, and by continuous learning. She enjoys explaining insights in simple words, a skill she built over 11 years of teaching.",
+      "priority": 12
+    },
+    {
+      "id": "why_company",
+      "category": "hiring",
+      "question": "Why do you want to work with us?",
+      "keywords": [
+        "why us",
+        "why our company",
+        "why this company",
+        "why do you want to work",
+        "why work here",
+        "why work for us",
+        "interested in our company",
+        "why this role",
+        "why this job",
+        "why apply",
+        "why are you applying"
+      ],
+      "answer": "Uzma wants an entry-level analytics role where she can apply Python, SQL, Power BI, Tableau and Excel to real business data, learn from an experienced team and grow as an analyst. To discuss how she can fit your team, email her at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a>.",
+      "priority": 12
+    },
+    {
+      "id": "why_leaving",
+      "category": "hiring",
+      "question": "Why are you leaving your current job?",
+      "keywords": [
+        "why are you leaving",
+        "leaving your job",
+        "leaving your current",
+        "why leave",
+        "why change jobs",
+        "why are you looking for a new job",
+        "reason for leaving",
+        "why switch jobs",
+        "why are you changing"
+      ],
+      "answer": "Uzma's goal is a career in data analytics, the field of her Master of Computer Science and her training. She currently works in an administrative support role and is seeking an entry-level Data Analyst or Junior Data Scientist position.",
+      "priority": 15
+    },
+    {
+      "id": "career_timeline",
+      "category": "profile",
+      "question": "What is your career timeline? Is there a gap?",
+      "keywords": [
+        "gap",
+        "career gap",
+        "resume gap",
+        "employment gap",
+        "gap in employment",
+        "timeline",
+        "what have you been doing",
+        "since graduation",
+        "since 2023",
+        "after your master",
+        "after graduating",
+        "career path",
+        "gap in your resume",
+        "gap in resume",
+        "gap in your work history",
+        "work history gap"
+      ],
+      "answer": "<b>Timeline:</b><br>• 11 years as a primary school teacher in Pakistan<br>• 2023: Master of Computer Science<br>• 2023–2026: self-directed data analytics training and portfolio projects (certifications in 2024 and 2026)<br>• Apr–May 2026: freelance data analyst on Upwork<br>• Dec 2026 – present: Administrative Support, Martin Kellogg Middle School (Newington, CT)",
+      "priority": 12
+    },
+    {
+      "id": "us_experience",
+      "category": "hiring",
+      "question": "Do you have US work experience?",
+      "keywords": [
+        "us experience",
+        "us work experience",
+        "american experience",
+        "work in the us",
+        "worked in the us",
+        "experience in the us",
+        "us based experience",
+        "experience in america"
+      ],
+      "answer": "Yes. Uzma works in Administrative Support at a public middle school in Newington, Connecticut (since Dec 2026) and completed US coursework through CT State Community College and Charter Oak State College (2026). She is a US Permanent Resident.",
+      "priority": 12
+    },
+    {
+      "id": "freelance",
+      "category": "hiring",
+      "question": "Are you open to freelance or contract work?",
+      "keywords": [
+        "freelance work",
+        "freelancer",
+        "contract work",
+        "contract to hire",
+        "consulting",
+        "gig",
+        "project based",
+        "short term project"
+      ],
+      "answer": "Uzma completed a freelance data project on Upwork (5.0-star rating). For freelance or contract opportunities, please email her at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a>.",
+      "priority": 12
+    },
+    {
+      "id": "work_schedule",
+      "category": "hiring",
+      "question": "Are you flexible with work hours, shifts or travel?",
+      "keywords": [
+        "work hours",
+        "working hours",
+        "shift",
+        "shifts",
+        "weekend",
+        "weekends",
+        "overtime",
+        "flexible",
+        "flexibility",
+        "work schedule",
+        "flexible schedule",
+        "travel",
+        "willing to travel"
+      ],
+      "answer": "Uzma currently works in a school role. For schedule, shift or travel flexibility, please email her at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a> so she can answer for the specific role.",
+      "priority": 12
+    },
+    {
+      "id": "office_tools",
+      "category": "tools",
+      "question": "Do you know Microsoft Office?",
+      "keywords": [
+        "microsoft office",
+        "ms office",
+        "office tools",
+        "ms word",
+        "microsoft word",
+        "google workspace",
+        "google docs",
+        "office software",
+        "wordpress"
+      ],
+      "answer": "Yes. Uzma uses Microsoft Office (Word, Excel) and Google Sheets. In Excel she works with pivot tables and Power Query. She also completed additional training in WordPress.",
+      "priority": 12
+    },
+    {
+      "id": "testimonials",
+      "category": "hiring",
+      "question": "Do you have client feedback or testimonials?",
+      "keywords": [
+        "testimonial",
+        "testimonials",
+        "client feedback",
+        "client rating",
+        "endorsement",
+        "endorsements",
+        "upwork rating",
+        "star rating",
+        "five star",
+        "5 star",
+        "reviews"
+      ],
+      "answer": "Yes. On Upwork, Uzma earned a <b>5.0-star client rating</b> and endorsements for quality and clear communication. References are also available on request.",
+      "priority": 12
+    },
+    {
+      "id": "certificate_proof",
+      "category": "hiring",
+      "question": "Can I verify your certificates?",
+      "keywords": [
+        "verify certificates",
+        "verify your certificates",
+        "certificate proof",
+        "certificate copies",
+        "show certificates",
+        "proof of certification",
+        "credential verification",
+        "copies of certificates",
+        "copies of your certificates",
+        "share copies",
+        "verify"
+      ],
+      "answer": "Certificate copies are available on request. Please email Uzma at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a>.",
+      "priority": 45
+    },
+    {
+      "id": "personal_questions",
+      "category": "hiring",
+      "question": "Personal questions (age, family, religion)",
+      "keywords": [
+        "age",
+        "how old",
+        "married",
+        "marital",
+        "religion",
+        "religious",
+        "pregnant",
+        "children",
+        "kids",
+        "family status",
+        "gender",
+        "ethnicity",
+        "born in",
+        "date of birth",
+        "birthday"
+      ],
+      "answer": "I focus on Uzma's professional background. Her work authorization: US Permanent Resident. For anything else, please contact her by email at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a>.",
+      "priority": 12
+    },
+    {
+      "id": "challenge_story",
+      "category": "behavioral",
+      "question": "Tell me about a challenge you faced in a project",
+      "keywords": [
+        "challenging project",
+        "biggest challenge",
+        "challenge you faced",
+        "problem you solved",
+        "solved a problem",
+        "difficult project",
+        "challenging situation",
+        "overcome",
+        "faced a challenge"
+      ],
+      "answer": "In the Titanic project, 19.9% of passengers (177 of 891) had no age, which could distort the age results. Uzma estimated each missing age from the median of the passenger's title and class group, marked those rows, and explained in the project notes that age-group results are approximate.",
+      "priority": 12
+    },
+    {
+      "id": "work_style",
+      "category": "behavioral",
+      "question": "How would you describe your work style?",
+      "keywords": [
+        "work style",
+        "working style",
+        "how do you work",
+        "describe yourself",
+        "describe your personality",
+        "personality",
+        "three words"
+      ],
+      "answer": "Organized, detail-oriented and a clear communicator. Uzma plans her work in small steps, checks data carefully before sharing results, and explains findings in simple words, habits she built over 11 years as a teacher.",
+      "priority": 12
+    },
+    {
+      "id": "about_bot",
+      "category": "profile",
+      "question": "Are you a real person or an AI?",
+      "keywords": [
+        "are you a bot",
+        "are you human",
+        "are you real",
+        "are you ai",
+        "is this ai",
+        "are you chatgpt",
+        "are you a robot",
+        "are you a person",
+        "real person",
+        "talking to a bot",
+        "who am i talking to"
+      ],
+      "answer": "I'm Uzma's Portfolio FAQ Bot, a keyword-matching chatbot she built with HTML, CSS, JavaScript and JSON. I'm not a generative AI: my answers come from a list Uzma wrote. For anything else, email her at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a>.",
+      "priority": 15
+    },
+    {
+      "id": "cover_letter",
+      "category": "hiring",
+      "question": "Do you have a cover letter?",
+      "keywords": [
+        "cover letter",
+        "application letter",
+        "motivation letter"
+      ],
+      "answer": "A cover letter is available on request. Please email Uzma at <a href='mailto:uzmaejaz1408@gmail.com'>uzmaejaz1408@gmail.com</a>.",
+      "priority": 12
+    },
+    {
+      "id": "project_links",
+      "category": "profile",
+      "question": "Where are the links to your projects and dashboards?",
+      "keywords": [
+        "project links",
+        "links to your projects",
+        "link to your project",
+        "github project links",
+        "dashboard link",
+        "dashboard links",
+        "link to your dashboard",
+        "view your dashboard",
+        "see your dashboards",
+        "tableau link"
+      ],
+      "answer": "<b>Project links:</b><br>• <a href='https://uasamsh.github.io/Portfolio_FAQ_Bot/' target='_blank'>Portfolio FAQ Chatbot</a> (<a href='https://github.com/uasamsh/Portfolio_FAQ_Bot' target='_blank'>code</a>)<br>• <a href='https://github.com/uasamsh/UPDATED_PROJECTS/tree/main/Tableau_Projects/Titanic_Project_updated' target='_blank'>Titanic Survival Analysis</a><br>• <a href='https://github.com/uasamsh/UPDATED_PROJECTS/tree/main/Tableau_Projects/World-Population-Analysis-Project' target='_blank'>World Population Analysis</a><br>More practice work: <a href='https://github.com/uasamsh' target='_blank'>github.com/uasamsh</a>",
+      "priority": 20
     }
   ]
 }
